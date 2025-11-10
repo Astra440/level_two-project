@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Haven - Your Literary Universe</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-animation"></div>
+
+  <nav class="topbar">
+    <div class="nav-container">
+      <div class="brand">
+        <span class="brand-icon">📖</span>
+        <span class="brand-text">Book Haven</span>
+      </div>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#genres">Genres</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+      <div class="auth-buttons">
+        <a href="../signin/signin.html" class="btn btn-ghost">Sign In</a>
+        <a href="../signup/signup.html" class="btn btn-solid">Join Haven</a>
+      </div>
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Discover Your Next Literary Adventure</h1>
+      <p>Step into a universe where every page turns into magic. Join thousands of passionate readers exploring infinite worlds, one story at a time.</p>
+      <div class="hero-buttons">
+        <a href="#" class="btn btn-solid btn-large">Start Reading</a>
+        <a href="#genres" class="btn btn-ghost btn-large">Explore Genres</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="book-stack">
+        <div class="book">📚</div>
+        <div class="book">✨</div>
+        <div class="book">🌙</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="genres" id="genres">
+    <div class="section-header">
+      <h2>Explore Infinite Worlds</h2>
+      <p>Every genre is a gateway to new adventures and untold stories</p>
+    </div>
+    <div class="genre-cards">
+      <div class="card">
+        <span class="card-icon">🔮</span>
+        <h3>Fantasy</h3>
+        <p>Embark on epic quests through mystical realms filled with magic and wonder</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">🔍</span>
+        <h3>Mystery</h3>
+        <p>Unravel complex puzzles and chase thrilling secrets that keep you guessing</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">💕</span>
+        <h3>Romance</h3>
+        <p>Experience passionate tales of love, connection, and heartfelt emotions</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">🥀</span>
+        <h3>Dark Romance</h3>
+        <p>Dive into forbidden desires and twisted love stories that captivate</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">🚀</span>
+        <h3>Sci-Fi</h3>
+        <p>Journey through futuristic worlds and explore the boundaries of imagination</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">📚</span>
+        <h3>Nonfiction</h3>
+        <p>Expand your knowledge with real stories and transformative insights</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <div class="section-header">
+      <h2>Voices from Our Community</h2>
+      <p>Real stories from readers who found their literary home</p>
+    </div>
+    <div class="reviews-grid">
+      <div class="review">
+        <span class="review-quote">"</span>
+        <div class="review-content">
+          <p class="review-text">Book Haven completely transformed how I discover books. The dark romance section introduced me to authors I never knew existed.</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">✨</div>
+            <div class="reviewer-info">
+              <h4>Sarah Mitchell</h4>
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+              <p class="reading">Reading: A Court of Thorns and Roses</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="review">
+        <span class="review-quote">"</span>
+        <div class="review-content">
+          <p class="review-text">As a lifelong sci-fi fan, I thought I'd explored everything. Book Haven reignited my love for reading. The interface is beautiful!</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">🌌</div>
+            <div class="reviewer-info">
+              <h4>Marcus Chen</h4>
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+              <p class="reading">Reading: The Expanse Series</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="about">
+    <div class="cta-box">
+      <div class="cta-content">
+        <h2>Your Next Chapter Awaits</h2>
+        <p>Join our thriving community of book lovers and unlock a universe of stories, recommendations, and connections.</p>
+        <a href="#" class="btn btn-solid btn-large">Begin Your Journey</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-brand">Book Haven</div>
+      <p class="footer-tagline">Where stories come alive and readers become family</p>
+      <div class="social-links">
+        <a href="#"><img src="./images/flat-color-icons--google.svg" alt=""></a>
+        <a href="#"><img src="./images/skill-icons--instagram.svg" alt=""></a>
+        <a href="#"><img src="./images/logos--facebook.svg" alt=""></a>
+      </div>
+      <p class="copyright">© 2025 Book Haven. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navMenu").classList.toggle("active");
+    }
+  </script>
+</body>
+</html>
